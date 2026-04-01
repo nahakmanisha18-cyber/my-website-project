@@ -1,0 +1,136 @@
+/* ================= MOBILE RESPONSIVE FIX ================= */
+
+/* Global Fix */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================= HEADER ================= */
+@media (max-width: 768px) {
+
+    .my_container {
+        padding: 0 1rem;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .header {
+        padding: 0.7rem 0;
+    }
+}
+
+/* ================= HERO ================= */
+@media (max-width: 768px) {
+
+    .hero {
+        height: 90vh;
+        padding-top: 80px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .hero .subheading {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .primary-cta,
+    .hero-buttons .secondary-cta {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* ================= ABOUT ================= */
+@media (max-width: 768px) {
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-image img {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 2rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= SECTIONS COMMON ================= */
+@media (max-width: 768px) {
+
+    .service-section,
+    .brand-section,
+    .testimonial-section,
+    .faq-section,
+    .quick-contact-section {
+        padding: 60px 0;
+    }
+
+    .service-title h2,
+    .brand-title,
+    .testimonial-title,
+    .faq-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* ================= CTA ================= */
+@media (max-width: 768px) {
+
+    .cta-title {
+        font-size: 1.6rem;
+        line-height: 1.4;
+    }
+}
+
+/* ================= QUICK CONTACT ================= */
+@media (max-width: 768px) {
+
+    .quick-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .icon-box {
+        margin-bottom: 10px;
+    }
+}
+
+/* ================= GALLERY ================= */
+@media (max-width: 768px) {
+
+    .gallery-section .col-3 {
+        width: 50%;
+    }
+}
+
+/* ================= FOOTER ================= */
+@media (max-width: 768px) {
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-bottom-links {
+        margin-top: 10px;
+    }
+}
